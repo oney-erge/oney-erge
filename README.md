@@ -24,7 +24,8 @@ I am especially interested in work that brings AI, robotics, and physical system
 |---|---|
 | [**YBM**](https://github.com/oney-erge/YBM) | An assistant for your own computer that runs on a local language model and records what it did. Tested on a 9B model and an 8 GB laptop GPU, with the results and the misses published. |
 | [**Afterimage**](https://github.com/oney-erge/Afterimage) | A research toolbox for running and studying LLMs on constrained hardware, with memory, placement, and inference strategies plus reproducible benchmarking. |
-| [**LocalDeploy**](https://github.com/oney-erge/LocalDeploy) | A hardware-aware platform for finding, deploying, managing, and benchmarking local AI models across different runtimes. |
+| [**LocalDeploy**](https://github.com/oney-erge/LocalDeploy) | Find the local AI models that fit your machine, run them in one click, and connect them to your tools through OpenAI, Anthropic and Ollama-compatible APIs. |
+| [**Text2Model Forge**](https://github.com/oney-erge/text2model-forge) | An experimental 3D asset studio that turns text or reference images into reviewable assets, with recorded checks and human approval. |
 | [**AgentGymnasium**](https://github.com/oney-erge/AgentGymnasium) | A visual physics environment where LLM agents build, simulate, evaluate, and iteratively improve physical designs. |
 | [**Creature Lab**](https://github.com/oney-erge/Creature-Lab) | Shove a real robot, see exactly why it fell, and prove the fix. Published robots and their trained policies, in a browser app on a laptop CPU. |
 | [**SegCraft**](https://github.com/oney-erge/SegCraft-Semantic-Segmentation) | A config-first toolkit for semantic segmentation training, evaluation, and image/video inference. |
